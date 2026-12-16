@@ -1,0 +1,4 @@
+sample	genome	annotation
+Chicken_Custom	/path/to/chicken.curated.fa.gz	/path/to/chicken.annotation.gff3.gz
+Duck	/path/to/duck_genomic.fna.gz	/path/to/duck_genomic.gff.gz
+Human	/path/to/human.fa.gz	/path/to/human.gtf.gz

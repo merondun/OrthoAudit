@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orthoaudit"
+version = "0.2.3"
+description = "Comparative genome annotation audits and phylogeny-guided gene naming"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["matplotlib>=3.6", "biopython>=1.83"]
+
+[project.urls]
+Homepage = "https://github.com/merondun/OrthoAudit"
+
+[project.scripts]
+orthoaudit = "orthoaudit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

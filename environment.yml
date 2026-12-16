@@ -1,0 +1,20 @@
+name: orthoaudit
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pip
+  - numpy<2.4
+  - setuptools >=77
+  - biopython >=1.83
+  - wheel
+  - matplotlib-base >=3.6
+  - gffread >=0.12.7
+  - orthofinder =2.5.5
+  - diamond >=2.1.7
+  - mcl
+  - fastme
+  - miniprot >=0.13
+  - ncbi-datasets-cli >=16
