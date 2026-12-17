@@ -159,17 +159,6 @@ This prints genomic coordinates ready to paste into IGV. Increase `N_GENOMES` fo
 - **It tidies up.** Raw OrthoFinder output is deleted once the compact evidence is saved.
 - **Keep some scepticism.** A protein hit is not proof of orthology and no hit is not proof of loss. The thresholds are exploratory ([Li, 2023](https://doi.org/10.1093/bioinformatics/btad014)), and the comparison is relative to the genomes you supplied, not an absolute completeness score.
 
-## Try the demo
-
-```bash
-python examples/make_demo.py --outdir demo_inputs
-orthoaudit scan --inputs demo_inputs --outdir demo_scan --threads 2
-orthoaudit assign --scan demo_scan --sample A --out-prefix demo_named/A --id-prefix DEMO_
-python -m unittest discover -s tests -v
-```
-
-Sample A is rigged: `DEMO001` is annotated as `OLD_NAME`, `DEMO004` has sequence but no annotation, and `DEMO005` is gone entirely.
-
 ## More
 
 - [Reference](docs/reference.md): every output column, status, input rule and restart behaviour, in full.
@@ -178,7 +167,7 @@ Sample A is rigged: `DEMO001` is annotated as `OLD_NAME`, `DEMO004` has sequence
 
 ## Method references
 
-- OrthoFinder: [Emms & Kelly, 2019](https://doi.org/10.1186/s13059-019-1832-y)
-- Miniprot: [Li, 2023](https://doi.org/10.1093/bioinformatics/btad014)
-- GffRead: [Pertea & Pertea, 2020](https://doi.org/10.12688/f1000research.23297.2)
+- OrthoFinder v2.5.5: [Emms & Kelly, 2019](https://doi.org/10.1186/s13059-019-1832-y)
+- Miniprot v0.18-r281: [Li, 2023](https://doi.org/10.1093/bioinformatics/btad014)
+- GffRead v0.12.9: [Pertea & Pertea, 2020](https://doi.org/10.12688/f1000research.23297.2)
 - Downloads: [NCBI Datasets](https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/command-line/datasets/download/genome/)
