@@ -1,6 +1,6 @@
 # OrthoAudit
 
-![](docs/orthoaudit.png)
+![](docs/orthoaudit_logo.png)
 
 **Find the genes your annotation forgot, and name the ones it left anonymous.**
 
